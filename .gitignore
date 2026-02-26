@@ -1,0 +1,56 @@
+# Entornos virtuales
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Variables de entorno
+.env
+*.env
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos compilados / distribución
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de VSCode
+.vscode/
+
+# Archivos de Jupyter (por si usas)
+.ipynb_checkpoints/
+
+# Archivos de cobertura
+.coverage
+coverage.xml
+htmlcov/
+
+# Caché de herramientas
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Configuración local
+*.local
+
+# Archivos de dependencias (opcional si quieres ignorarlos)
+# requirements.txt
+# poetry.lock
+# Pipfile.lock
