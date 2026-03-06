@@ -12,4 +12,4 @@ print("Pregunta: ", pregunta)
 
 respuesta = llm.invoke(pregunta)
 
-print("Respuesta del modelo",respuesta.content)
+print("Respuesta del modelo: ",respuesta.content)
